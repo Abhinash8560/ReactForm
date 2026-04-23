@@ -1,0 +1,33 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.formInput {
+  width: 100%;
+  padding: 3px;
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+}
+
+.formInput input,
+.formInput select {
+  width: 16rem;
+  height: 28px;
+  padding-left: 6px;
+  font-size: 16px;
+}
+
+.genderBox {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start;
+  padding: 8px;
+  margin-left: 25px;
+}
+
+.genderBox input {
+  width: auto;
+  height: auto;
+}
